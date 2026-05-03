@@ -1,0 +1,635 @@
+/* Site-wide page setup */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* Shared sizing for visual media */
+img,
+iframe {
+    max-width: 100%;
+    display: block;
+}
+
+/* Default link presentation */
+a {
+    color: #f9423a;
+    text-decoration: none;
+}
+
+/* Interactive link states */
+a:hover,
+a:focus {
+    text-decoration: underline;
+}
+
+/* Main centered content wrapper */
+.page-shell {
+    width: min(1180px, 94%);
+    margin: 0 auto;
+}
+
+/* Shared page header */
+.site-header {
+    border-bottom: 3px solid #f9423a;
+    background: linear-gradient(90deg, #111111 0%, #1a1a1a 55%, #2b0b0b 100%);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+/* Header row alignment */
+.site-header .page-shell {
+    display: grid;
+    grid-template-columns: 1.1fr 2fr 1fr;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+/* Site brand block */
+.site-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+/* Main site logo text */
+.site-brand-title {
+    color: #f9423a;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    margin: 0;
+}
+
+/* Small subtitle under logo */
+.site-brand-subtitle {
+    font-size: 0.95rem;
+    color: #f5f5f5;
+}
+
+/* Navigation list */
+.site-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+/* Navigation links */
+.site-nav a {
+    border: 2px solid #f9423a;
+    border-radius: 999px;
+    padding: 0.65rem 1rem;
+    font-weight: 700;
+    color: #f5f5f5;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Navigation hover and focus state */
+.site-nav a:hover,
+.site-nav a:focus,
+.site-nav a.current {
+    background-color: #f9423a;
+    color: #0b0b0b;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Header utility column */
+.header-tools {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.75rem;
+}
+
+/* Current time badge */
+.visit-badge {
+    border: 1px solid #f9423a;
+    border-radius: 999px;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+
+/* ID selector example for the time badge */
+#visitBadge {
+    letter-spacing: 0.01em;
+}
+
+/* Audio player wrapper */
+.audio-widget {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid #f9423a;
+    border-radius: 999px;
+    padding: 0.45rem 0.75rem;
+}
+
+/* Audio player controls */
+.audio-widget button {
+    background-color: transparent;
+    color: #f5f5f5;
+    border: 1px solid #f9423a;
+    border-radius: 999px;
+    cursor: pointer;
+    padding: 0.35rem 0.55rem;
+}
+
+/* Audio slider */
+.audio-widget input[type="range"] {
+    width: 110px;
+    accent-color: #f9423a;
+}
+
+/* Shared main content padding */
+main {
+    padding: 2.2rem 0 3rem;
+}
+
+/* Primary page heading */
+h1 {
+    color: #f9423a;
+    font-size: clamp(2.3rem, 4vw, 4rem);
+    line-height: 1.05;
+    margin: 0 0 1rem;
+}
+
+/* Secondary headings */
+h2,
+h3 {
+    color: #f9423a;
+    margin-top: 0;
+}
+
+/* Intro paragraph width */
+.page-intro {
+    max-width: 68ch;
+    margin-bottom: 1.5rem;
+}
+
+/* Home hero area */
+.hero-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2.2rem;
+}
+
+/* Hero callout box */
+.hero-copy {
+    background-color: #121212;
+    border: 2px solid #f9423a;
+    border-radius: 18px;
+    padding: 1.7rem;
+    box-shadow: 0 0 0 1px rgba(249, 66, 58, 0.18);
+}
+
+/* Highlighted inline text */
+.accent-text {
+    color: #f9423a;
+    font-weight: 700;
+}
+
+/* Hero utility links */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1rem;
+}
+
+/* Shared button style */
+.button-link {
+    display: inline-block;
+    background: linear-gradient(135deg, #f9423a 0%, #8e1712 100%);
+    color: #f5f5f5;
+    border-radius: 999px;
+    padding: 0.8rem 1.15rem;
+    font-weight: 700;
+    border: 2px solid #f9423a;
+}
+
+/* Button hover state */
+.button-link:hover,
+.button-link:focus {
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Rotating image frame */
+.hero-figure {
+    background-color: #121212;
+    border: 2px solid #f9423a;
+    border-radius: 18px;
+    padding: 1rem;
+}
+
+/* Image used by the home rotator */
+.rotating-image {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 14px;
+    animation: floatPoster 4s ease-in-out infinite;
+}
+
+/* Caption beneath the home image */
+.image-caption {
+    margin-top: 0.85rem;
+    font-size: 0.95rem;
+}
+
+/* Three-column feature grid */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Reusable content card */
+.panel {
+    background-color: #121212;
+    border: 1px solid rgba(249, 66, 58, 0.55);
+    border-radius: 18px;
+    padding: 1.25rem;
+}
+
+/* Shared list spacing */
+.panel ul,
+.panel ol,
+.faq-aside ul {
+    padding-left: 1.25rem;
+    margin-bottom: 0;
+}
+
+/* Two-column spotlight area */
+.spotlight-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 1.2rem;
+}
+
+/* Characters page intro block */
+.character-overview {
+    overflow: auto;
+    background-color: #121212;
+    border: 1px solid rgba(249, 66, 58, 0.55);
+    border-radius: 18px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Floated image to show float layout */
+.float-poster {
+    float: right;
+    width: 240px;
+    margin: 0 0 1rem 1.2rem;
+    border-radius: 16px;
+    border: 2px solid #f9423a;
+}
+
+/* Character table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0 2rem;
+    background-color: #121212;
+}
+
+/* Shared cell styling */
+th,
+td {
+    border: 1px solid rgba(245, 245, 245, 0.25);
+    padding: 0.95rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Table header row */
+th {
+    background-color: #2a0f0f;
+    color: #f5f5f5;
+}
+
+/* Alternate table row color */
+tbody tr:nth-child(even) {
+    background-color: rgba(249, 66, 58, 0.08);
+}
+
+/* Character card grid */
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+
+/* Individual character cards */
+.character-card {
+    background-color: #121212;
+    border: 1px solid rgba(249, 66, 58, 0.55);
+    border-radius: 18px;
+    padding: 1rem;
+}
+
+/* Character card images */
+.character-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 0.85rem;
+}
+
+/* Survey form layout */
+.survey-form {
+    display: grid;
+    gap: 1rem;
+    background-color: #121212;
+    border: 1px solid rgba(249, 66, 58, 0.55);
+    border-radius: 18px;
+    padding: 1.5rem;
+}
+
+/* Rows that place two inputs side by side */
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* Form group wrapper */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+/* Labels for form controls */
+label,
+legend {
+    font-weight: 700;
+}
+
+/* Required symbol */
+.required {
+    color: #f9423a;
+}
+
+/* Inputs, selects, and textareas */
+input,
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem;
+    border: 1px solid rgba(245, 245, 245, 0.35);
+    border-radius: 10px;
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+}
+
+/* Checkbox and radio alignment */
+.choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem 1.5rem;
+    margin-top: 0.4rem;
+}
+
+/* Checkbox and radio label alignment */
+.choice-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-weight: 400;
+}
+
+/* Checkbox and radio sizing */
+.choice-group input {
+    width: auto;
+}
+
+/* Slider block */
+.range-wrap {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Slider input */
+.range-wrap input[type="range"] {
+    flex: 1;
+    accent-color: #f9423a;
+}
+
+/* Form buttons row */
+.form-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Button elements used in the form */
+.form-buttons button,
+.form-buttons input[type="submit"],
+.form-buttons input[type="reset"] {
+    width: auto;
+    border: 2px solid #f9423a;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #f9423a 0%, #8e1712 100%);
+    color: #f5f5f5;
+    cursor: pointer;
+    font-weight: 700;
+    padding: 0.8rem 1.3rem;
+}
+
+/* FAQ layout */
+.faq-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 1.2rem;
+}
+
+/* FAQ description list card */
+.faq-list {
+    background-color: #121212;
+    border: 1px solid rgba(249, 66, 58, 0.55);
+    border-radius: 18px;
+    padding: 1.4rem;
+}
+
+/* FAQ terms */
+.faq-list dt {
+    color: #f9423a;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+/* FAQ descriptions */
+.faq-list dd {
+    margin: 0.35rem 0 0;
+}
+
+/* Sidebar beside FAQ */
+.faq-aside {
+    background-color: #121212;
+    border: 1px solid rgba(249, 66, 58, 0.55);
+    border-radius: 18px;
+    padding: 1.4rem;
+}
+
+/* Contact page layout */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 1.2rem;
+}
+
+/* Contact details card */
+.contact-card,
+.map-card {
+    background-color: #121212;
+    border: 1px solid rgba(249, 66, 58, 0.55);
+    border-radius: 18px;
+    padding: 1.4rem;
+}
+
+/* Contact map frame */
+.map-frame {
+    width: 100%;
+    min-height: 340px;
+    border: 0;
+    border-radius: 14px;
+}
+
+/* Footer area */
+.site-footer {
+    border-top: 3px solid #f9423a;
+    padding: 1.4rem 0 2rem;
+    background-color: #111111;
+}
+
+/* Footer content layout */
+.site-footer .page-shell {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Footer text area */
+.footer-copy {
+    max-width: 550px;
+}
+
+/* Social button row */
+.social-links {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+/* Social buttons */
+.social-button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #f9423a;
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+    font-weight: 700;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Social button hover state */
+.social-button:hover,
+.social-button:focus {
+    background-color: #f9423a;
+    color: #0b0b0b;
+    transform: scale(1.06);
+    text-decoration: none;
+}
+
+/* Accent text line in the footer */
+.footer-note {
+    color: #f9423a;
+}
+
+/* Animation for the hero image */
+@keyframes floatPoster {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Tablet layout adjustments */
+@media (max-width: 980px) {
+    .site-header .page-shell,
+    .hero-layout,
+    .spotlight-grid,
+    .faq-layout,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .header-tools {
+        align-items: flex-start;
+    }
+
+    .feature-grid,
+    .character-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile layout adjustments */
+@media (max-width: 640px) {
+    .site-brand-title {
+        font-size: 1.45rem;
+    }
+
+    .audio-widget {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .rotating-image,
+    .character-card img {
+        height: auto;
+    }
+
+    .float-poster {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+
+    .form-buttons,
+    .site-footer .page-shell,
+    .social-links {
+        justify-content: flex-start;
+    }
+}

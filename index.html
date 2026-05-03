@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Head information for the home page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spider-Verse Movie Zone introduces Miles Morales, major characters, and fan favorites from the Spider-Verse films.">
+    <title>Spider-Verse Movie Zone | Home</title>
+    <link rel="stylesheet" href="css/final.css">
+</head>
+<body>
+    
+<header class="site-header">
+    <div class="page-shell">
+        <!-- Site branding -->
+        <div class="site-brand">
+            <p class="site-brand-title">Spider-Verse <span class="footer-note">Movie Zone</span></p>
+            <span class="site-brand-subtitle">A fan-made guide to Miles Morales and the Spider-Verse.</span>
+        </div>
+
+        <!-- Primary site navigation -->
+        <nav class="site-nav" aria-label="Primary">
+            <a href="index.html" class="current">Home</a>
+            <a href="characters.html">Characters</a>
+            <a href="fanSurvey.html">Fan Survey</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contactUs.html">Contact Us</a>
+        </nav>
+
+        <!-- Utility tools in the header -->
+        <div class="header-tools">
+            <div class="visit-badge" id="visitBadge">Current visit time loading...</div>
+            <div class="audio-widget">
+                <audio id="siteAudio" preload="metadata">
+                    <source src="spiderman-theme.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <button type="button" id="playPauseBtn" aria-label="Play or pause the soundtrack preview">Play</button>
+                <input type="range" id="audioSeek" value="0" min="0" max="100" aria-label="Audio progress slider">
+                <button type="button" id="muteBtn" aria-label="Mute the soundtrack preview">Mute</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+    <!-- Main content for the home page -->
+    <main class="page-shell">
+        <!-- Hero content introducing the website -->
+        <section class="hero-layout">
+            <div class="hero-copy">
+                <h1>Miles Morales steps into a bigger Spider-Verse.</h1>
+                <p class="page-intro">This website highlights the characters, art style, and fan excitement around the Spider-Verse films. The pages introduce major characters, answer common questions, and collect fan reactions in a class project website.</p>
+                <p>The Spider-Verse movies are memorable because they blend <span class="accent-text">comic-book visuals</span>, emotional storytelling, and a soundtrack that matches Miles Morales perfectly.</p>
+                <div class="hero-actions">
+                    <a class="button-link" href="characters.html">Meet the characters</a>
+                    <a class="button-link" href="https://www.youtube.com/watch?v=shW9i6k8cB0" target="_blank" rel="noopener" title="Watch the official Spider-Man: Across the Spider-Verse trailer in a new tab">Watch the trailer</a>
+                </div>
+            </div>
+
+            <!-- Rotating image gallery driven by JavaScript -->
+            <figure class="hero-figure">
+                <img id="rotatingImage" class="rotating-image" src="images/milesShort.gif" alt="Miles Morales moving across a neon city backdrop.">
+                <figcaption id="imageCaption" class="image-caption">The Spider-Verse movies stand out because every frame looks like a comic panel in motion.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Three side-by-side sections on wide screens -->
+        <section class="feature-grid" aria-label="Home page highlights">
+            <article class="panel">
+                <h2>Why fans connect with Miles</h2>
+                <ul>
+                    <li>He grows from uncertainty into confidence.</li>
+                    <li>His family relationships feel realistic and warm.</li>
+                    <li>His version of Spider-Man represents a new generation of heroes.</li>
+                </ul>
+            </article>
+
+            <article class="panel">
+                <h2>Best way to explore this site</h2>
+                <ol>
+                    <li>Start with the character guide.</li>
+                    <li>Check the FAQ for quick answers.</li>
+                    <li>Finish by sharing your favorites in the fan survey.</li>
+                </ol>
+            </article>
+
+            <article class="panel">
+                <h2>What this project demonstrates</h2>
+                <p>This multi-page website uses HTML5, external CSS, responsive design, internal and external links, multimedia, and JavaScript interactivity to match the Stage 4 project requirements.</p>
+            </article>
+        </section>
+
+        <!-- Additional side-by-side content -->
+        <section class="spotlight-grid">
+            <article class="panel">
+                <h2>Fan spotlight</h2>
+                <p>The Spider-Verse movies balance humor, action, and heart. They also create room for many Spider characters without losing Miles as the emotional center of the story.</p>
+                <p>If you enjoy animated films with bold design choices, this franchise is one of the strongest modern examples of creative storytelling in superhero movies.</p>
+            </article>
+
+            <aside class="panel">
+                <h2>Quick facts</h2>
+                <p><strong>Featured hero:</strong> Miles Morales</p>
+                <p><strong>Main setting:</strong> Multiple dimensions across the Spider-Verse</p>
+                <p><strong>Most recognizable themes:</strong> Identity, responsibility, and belonging</p>
+            </aside>
+        </section>
+    </main>
+
+    
+<footer class="site-footer">
+    <div class="page-shell">
+        <!-- Footer text and contact information -->
+        <div class="footer-copy">
+            <p class="footer-note"><strong>Spider-Verse Movie Zone</strong> celebrates the style, music, and characters from the animated Spider-Verse films.</p>
+            <p>
+                Email: <a href="mailto:spiderversemoviezone@example.com">spiderversemoviezone@example.com</a>
+                <span aria-hidden="true">|</span>
+                Phone: (555) 014-6160
+            </p>
+            <p>&copy; 2026 Spider-Verse Movie Zone. This fan project was created for a web design class.</p>
+        </div>
+
+        <!-- Social media buttons -->
+        <div class="social-links" aria-label="Social media links">
+            <a class="social-button" href="https://www.instagram.com/sonypictures/" target="_blank" rel="noopener" title="Open Sony Pictures on Instagram in a new tab">IG</a>
+            <a class="social-button" href="https://www.youtube.com/@SonyPictures" target="_blank" rel="noopener" title="Open Sony Pictures on YouTube in a new tab">YT</a>
+            <a class="social-button" href="https://www.imdb.com/title/tt9362722/" target="_blank" rel="noopener" title="Open the Spider-Man: Across the Spider-Verse page on IMDb in a new tab">DB</a>
+        </div>
+    </div>
+</footer>
+
+    
+<script>
+    // Load the shared audio controls only when the audio player is present.
+    const audio = document.getElementById("siteAudio");
+    const playPauseBtn = document.getElementById("playPauseBtn");
+    const muteBtn = document.getElementById("muteBtn");
+    const audioSeek = document.getElementById("audioSeek");
+    const visitBadge = document.getElementById("visitBadge");
+
+    // Display the weekday, date, and time for the current visit.
+    function updateVisitTime() {
+        const now = new Date();
+        visitBadge.textContent = now.toLocaleString(undefined, {
+            weekday: "long",
+            month: "long",
+            day: "numeric",
+            year: "numeric",
+            hour: "numeric",
+            minute: "2-digit"
+        });
+    }
+
+    updateVisitTime();
+    setInterval(updateVisitTime, 60000);
+
+    // Play or pause the soundtrack preview.
+    playPauseBtn.addEventListener("click", async () => {
+        try {
+            if (audio.paused) {
+                await audio.play();
+                playPauseBtn.textContent = "Pause";
+            } else {
+                audio.pause();
+                playPauseBtn.textContent = "Play";
+            }
+        } catch (error) {
+            alert("The soundtrack preview could not start. Make sure spiderman-theme.mp3 stays in the final4 folder.");
+        }
+    });
+
+    // Mute or unmute the soundtrack preview.
+    muteBtn.addEventListener("click", () => {
+        audio.muted = !audio.muted;
+        muteBtn.textContent = audio.muted ? "Unmute" : "Mute";
+    });
+
+    // Update the progress bar as the audio plays.
+    audio.addEventListener("timeupdate", () => {
+        if (audio.duration) {
+            audioSeek.value = (audio.currentTime / audio.duration) * 100;
+        }
+    });
+
+    // Allow the visitor to scrub through the audio clip.
+    audioSeek.addEventListener("input", () => {
+        if (audio.duration) {
+            audio.currentTime = (audioSeek.value / 100) * audio.duration;
+        }
+    });
+
+    // Reset the play button after the clip finishes.
+    audio.addEventListener("ended", () => {
+        playPauseBtn.textContent = "Play";
+        audioSeek.value = 0;
+    });
+
+    // Rotate the featured image on the home page every 10 seconds.
+    const rotatingImage = document.getElementById("rotatingImage");
+    const imageCaption = document.getElementById("imageCaption");
+
+    if (rotatingImage && imageCaption) {
+        const gallery = [
+            {
+                src: "images/milesShort.gif",
+                alt: "Miles Morales moving across a neon city backdrop.",
+                caption: "The Spider-Verse movies stand out because every frame looks like a comic panel in motion."
+            },
+            {
+                src: "images/milesGif.gif",
+                alt: "Miles Morales swinging through the city skyline.",
+                caption: "Miles Morales brings heart, humor, and growth to every scene in the franchise."
+            },
+            {
+                src: "images/teamSpidey.jpg",
+                alt: "A group image showing Spider heroes working together.",
+                caption: "The Spider Society makes the universe feel huge while still keeping Miles at the center."
+            }
+        ];
+
+        let currentImage = 0;
+
+        function showNextImage() {
+            currentImage = (currentImage + 1) % gallery.length;
+            rotatingImage.src = gallery[currentImage].src;
+            rotatingImage.alt = gallery[currentImage].alt;
+            imageCaption.textContent = gallery[currentImage].caption;
+        }
+
+        setInterval(showNextImage, 10000);
+    }
+</script>
+
+</body>
+</html>

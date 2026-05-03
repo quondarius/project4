@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Head information for the contact page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Spider-Verse Movie Zone and view the featured map location.">
+    <title>Spider-Verse Movie Zone | Contact Us</title>
+    <link rel="stylesheet" href="css/final.css">
+</head>
+<body>
+    
+<header class="site-header">
+    <div class="page-shell">
+        <!-- Site branding -->
+        <div class="site-brand">
+            <p class="site-brand-title">Spider-Verse <span class="footer-note">Movie Zone</span></p>
+            <span class="site-brand-subtitle">A fan-made guide to Miles Morales and the Spider-Verse.</span>
+        </div>
+
+        <!-- Primary site navigation -->
+        <nav class="site-nav" aria-label="Primary">
+            <a href="index.html">Home</a>
+            <a href="characters.html">Characters</a>
+            <a href="fanSurvey.html">Fan Survey</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contactUs.html" class="current">Contact Us</a>
+        </nav>
+
+        <!-- Utility tools in the header -->
+        <div class="header-tools">
+            <div class="visit-badge" id="visitBadge">Current visit time loading...</div>
+            <div class="audio-widget">
+                <audio id="siteAudio" preload="metadata">
+                    <source src="spiderman-theme.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <button type="button" id="playPauseBtn" aria-label="Play or pause the soundtrack preview">Play</button>
+                <input type="range" id="audioSeek" value="0" min="0" max="100" aria-label="Audio progress slider">
+                <button type="button" id="muteBtn" aria-label="Mute the soundtrack preview">Mute</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+    <!-- Main content for the contact page -->
+    <main class="page-shell">
+        <section>
+            <h1>Contact Us</h1>
+            <p class="page-intro">Use the contact information below if you want to ask about this fan project, discuss the movies, or share a classroom review of the site.</p>
+        </section>
+
+        <!-- Contact details and map -->
+        <section class="contact-layout">
+            <article class="contact-card">
+                <h2>Contact information</h2>
+                <address>
+                    Spider-Verse Movie Zone<br>
+                    1701 W Will Rogers Blvd<br>
+                    Claremore, OK 74017
+                </address>
+                <p><strong>Email:</strong> <a href="mailto:spiderversemoviezone@example.com">spiderversemoviezone@example.com</a></p>
+                <p><strong>Phone:</strong> (555) 014-6160</p>
+                <p><strong>Office hours:</strong> Monday-Friday, 9:00 AM to 4:00 PM</p>
+                <p><a class="button-link" href="https://www.rsu.edu/" target="_blank" rel="noopener" title="Open the Rogers State University website in a new tab">Visit Rogers State University</a></p>
+            </article>
+
+            <article class="map-card">
+                <h2>Map</h2>
+                <iframe class="map-frame" src="https://www.google.com/maps?q=Rogers%20State%20University%20Claremore%20OK&output=embed" title="Map showing Rogers State University"></iframe>
+            </article>
+        </section>
+    </main>
+
+    
+<footer class="site-footer">
+    <div class="page-shell">
+        <!-- Footer text and contact information -->
+        <div class="footer-copy">
+            <p class="footer-note"><strong>Spider-Verse Movie Zone</strong> celebrates the style, music, and characters from the animated Spider-Verse films.</p>
+            <p>
+                Email: <a href="mailto:spiderversemoviezone@example.com">spiderversemoviezone@example.com</a>
+                <span aria-hidden="true">|</span>
+                Phone: (555) 014-6160
+            </p>
+            <p>&copy; 2026 Spider-Verse Movie Zone. This fan project was created for a web design class.</p>
+        </div>
+
+        <!-- Social media buttons -->
+        <div class="social-links" aria-label="Social media links">
+            <a class="social-button" href="https://www.instagram.com/sonypictures/" target="_blank" rel="noopener" title="Open Sony Pictures on Instagram in a new tab">IG</a>
+            <a class="social-button" href="https://www.youtube.com/@SonyPictures" target="_blank" rel="noopener" title="Open Sony Pictures on YouTube in a new tab">YT</a>
+            <a class="social-button" href="https://www.imdb.com/title/tt9362722/" target="_blank" rel="noopener" title="Open the Spider-Man: Across the Spider-Verse page on IMDb in a new tab">DB</a>
+        </div>
+    </div>
+</footer>
+
+    
+<script>
+    // Load the shared audio controls only when the audio player is present.
+    const audio = document.getElementById("siteAudio");
+    const playPauseBtn = document.getElementById("playPauseBtn");
+    const muteBtn = document.getElementById("muteBtn");
+    const audioSeek = document.getElementById("audioSeek");
+    const visitBadge = document.getElementById("visitBadge");
+
+    // Display the weekday, date, and time for the current visit.
+    function updateVisitTime() {
+        const now = new Date();
+        visitBadge.textContent = now.toLocaleString(undefined, {
+            weekday: "long",
+            month: "long",
+            day: "numeric",
+            year: "numeric",
+            hour: "numeric",
+            minute: "2-digit"
+        });
+    }
+
+    updateVisitTime();
+    setInterval(updateVisitTime, 60000);
+
+    // Play or pause the soundtrack preview.
+    playPauseBtn.addEventListener("click", async () => {
+        try {
+            if (audio.paused) {
+                await audio.play();
+                playPauseBtn.textContent = "Pause";
+            } else {
+                audio.pause();
+                playPauseBtn.textContent = "Play";
+            }
+        } catch (error) {
+            alert("The soundtrack preview could not start. Make sure spiderman-theme.mp3 stays in the final4 folder.");
+        }
+    });
+
+    // Mute or unmute the soundtrack preview.
+    muteBtn.addEventListener("click", () => {
+        audio.muted = !audio.muted;
+        muteBtn.textContent = audio.muted ? "Unmute" : "Mute";
+    });
+
+    // Update the progress bar as the audio plays.
+    audio.addEventListener("timeupdate", () => {
+        if (audio.duration) {
+            audioSeek.value = (audio.currentTime / audio.duration) * 100;
+        }
+    });
+
+    // Allow the visitor to scrub through the audio clip.
+    audioSeek.addEventListener("input", () => {
+        if (audio.duration) {
+            audio.currentTime = (audioSeek.value / 100) * audio.duration;
+        }
+    });
+
+    // Reset the play button after the clip finishes.
+    audio.addEventListener("ended", () => {
+        playPauseBtn.textContent = "Play";
+        audioSeek.value = 0;
+    });
+
+    // Rotate the featured image on the home page every 10 seconds.
+    const rotatingImage = document.getElementById("rotatingImage");
+    const imageCaption = document.getElementById("imageCaption");
+
+    if (rotatingImage && imageCaption) {
+        const gallery = [
+            {
+                src: "images/milesShort.gif",
+                alt: "Miles Morales moving across a neon city backdrop.",
+                caption: "The Spider-Verse movies stand out because every frame looks like a comic panel in motion."
+            },
+            {
+                src: "images/milesGif.gif",
+                alt: "Miles Morales swinging through the city skyline.",
+                caption: "Miles Morales brings heart, humor, and growth to every scene in the franchise."
+            },
+            {
+                src: "images/teamSpidey.jpg",
+                alt: "A group image showing Spider heroes working together.",
+                caption: "The Spider Society makes the universe feel huge while still keeping Miles at the center."
+            }
+        ];
+
+        let currentImage = 0;
+
+        function showNextImage() {
+            currentImage = (currentImage + 1) % gallery.length;
+            rotatingImage.src = gallery[currentImage].src;
+            rotatingImage.alt = gallery[currentImage].alt;
+            imageCaption.textContent = gallery[currentImage].caption;
+        }
+
+        setInterval(showNextImage, 10000);
+    }
+</script>
+
+</body>
+</html>
